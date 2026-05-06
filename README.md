@@ -1,0 +1,1 @@
+```soluation.ts file i have never console.log use any problem in this file .beacuse i have in doubt thats why i am not use extra console.log to run any problem. ```
